@@ -7,6 +7,8 @@ persist.qm8626.extleds_2.enable=1
 persist.qm8626.intleds_1.enable=1
 persist.qm8626.andled_1.enable=0
 persist.qm8626.andled_2.enable=0
+persist.qm8626.sernum=NOT DEFINED
+persist.qm8626.mcdid=NOT DEFINED
 #qm8626 SW version
 ro.qm8626.version=NOT DEFINED
 #qm8626 model version
