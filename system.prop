@@ -9,10 +9,13 @@ persist.qm8626.andled_1.enable=0
 persist.qm8626.andled_2.enable=0
 persist.qm8626.sernum=NOT DEFINED
 persist.qm8626.mcdid=NOT DEFINED
+persist.qm8626.log.enable=1
 #qm8626 SW version
 ro.qm8626.version=NOT DEFINED
 #qm8626 model version
 ro.qm8626.model=0
+# tracks qm8626 HWID
+ro.qm8626.hwid
 
 #
 # system.prop for msm8226
