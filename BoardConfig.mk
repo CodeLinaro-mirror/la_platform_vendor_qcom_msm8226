@@ -105,6 +105,9 @@ MALLOC_IMPL := dlmalloc
 #Disable memcpy_base.S optimization
 TARGET_CPU_MEMCPY_BASE_OPT_DISABLE := true
 
+#QM8626 Recovery Feature
+TARGET_RECOVERY_NOTIFIER_LIB := librecovery_notifier_qcom
+
 USE_OPENGL_RENDERER := true
 
 # Required for QM8626 first boot time
