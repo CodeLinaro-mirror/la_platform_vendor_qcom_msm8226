@@ -11,6 +11,8 @@ persist.qm8626.sernum=NOT DEFINED
 persist.qm8626.mcdid=NOT DEFINED
 persist.qm8626.log.enable=1
 persist.qm8626.product.manuf=NOT DEFINED
+# BT page timeout in 625uS, 8192x625=5.12secs
+persist.qm8626.btm.page.timeout=8192
 #qm8626 SW version
 ro.qm8626.version=NOT DEFINED
 #qm8626 model version
