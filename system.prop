@@ -10,12 +10,15 @@ persist.qm8626.intleds_1.enable=1
 persist.qm8626.sernum=NOT DEFINED
 persist.qm8626.mcdid=NOT DEFINED
 persist.qm8626.log.enable=1
+persist.qm8626.product.manuf=NOT DEFINED
 #qm8626 SW version
 ro.qm8626.version=NOT DEFINED
 #qm8626 model version
 ro.qm8626.model=0
 # tracks qm8626 HWID
 ro.qm8626.hwid
+# QM8626 allows OEM to change this
+ro.product.manufacturer
 
 #
 # system.prop for msm8226
