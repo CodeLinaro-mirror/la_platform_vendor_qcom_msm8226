@@ -106,7 +106,7 @@ MALLOC_IMPL := dlmalloc
 TARGET_CPU_MEMCPY_BASE_OPT_DISABLE := true
 
 #QM8626 Recovery Feature
-TARGET_RECOVERY_NOTIFIER_LIB := librecovery_notifier_qcom
+TARGET_RECOVERY_NOTIFIER_LIB := librecovery_notifier_qti
 
 USE_OPENGL_RENDERER := true
 
