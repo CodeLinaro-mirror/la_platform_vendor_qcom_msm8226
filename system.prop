@@ -20,6 +20,12 @@ ro.qm8626.model=0
 ro.qm8626.hwid
 # QM8626 allows OEM to change this
 ro.product.manufacturer
+# Qm8626 2net2 properties
+persist.2net.ghir_server=NOT DEFINED
+persist.2net.vh_id=NOT DEFINED
+persist.2net.auth_code=NOT DEFINED
+# Track temp USB client mode until pwr cycle
+ro.qm8626.usb_temp_cl
 
 #
 # system.prop for msm8226
